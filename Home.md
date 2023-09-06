@@ -1,6 +1,8 @@
 KCDK(Kojosen Command Development Kit)/攻城戦コマンド開発キットとは、  
 攻城戦（攻守に分かれて戦うゲーム）を簡単に作成する目的で作られたコマンドセットです。
-リファレンスはこちらから
+
+* KCDKの解説は[こちら](https://github.com/Nishitox/KCDK/wiki/Reference)から。
+* こちらからチュートリアルを参照できます。
 
 # 対応バージョン
 
